@@ -1,0 +1,14 @@
+{
+ "contacts": {
+   "System Agent": {
+     "chatId": "agent:main:main",
+     "channel": "openclaw",
+     "email": null
+   },
+   "John Doe": {
+     "chatId": "telegram:1234567890",
+     "channel": "telegram",
+     "email": "john.doe@example.com"
+   }
+ }
+}

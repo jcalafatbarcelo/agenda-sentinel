@@ -1,0 +1,21 @@
+{
+  "name": "agenda-sentinel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reliable reminder and scheduling engine for OpenClaw agents, with Google Calendar as source of truth and deterministic Telegram delivery.",
+  "scripts": {
+    "db:init": "node src/commands/init-db.js",
+    "reminder:create": "node src/commands/create-reminder.js",
+    "reminder:update": "node src/commands/update-reminder.js",
+    "reminder:cancel": "node src/commands/cancel-reminder.js",
+    "reminder:list": "node src/commands/list-reminders.js",
+    "worker:dispatch": "node src/worker/dispatch-reminders.js",
+    "worker:scheduler": "node src/worker/scheduler.js",
+    "worker:watcher": "node scripts/ensure-scheduler.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
